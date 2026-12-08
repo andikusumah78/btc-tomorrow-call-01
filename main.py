@@ -8,10 +8,13 @@ Pure standard library, deterministic: the same call every run.
 import os
 from pathlib import Path
 
+# Reference anchor: BTC ~$46,287 (Binance BTC/USDT, 8 Dec 2026 17:05 UTC);
+# the call's path starts from ~$46,300 so the move is checkable. Catalyst:
+# the Fed decision on 9 Dec 2026 (futures price ~90% odds of a 25bp hike).
 CALL = (
-    "Tomorrow BTC drops toward $44,800 as the Fed delivers its widely "
-    "expected 25bp hike with hawkish guidance that drains risk appetite. "
-    "The call is dead if BTC closes above $47,500."
+    "Tomorrow BTC drops from ~$46,300 toward $44,800 as the Fed delivers "
+    "its widely expected 25bp hike with hawkish guidance that drains risk "
+    "appetite. The call is dead if BTC closes above $47,500."
 )
 
 
